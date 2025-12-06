@@ -1,0 +1,41 @@
+# Byte-code files
+*.pyc
+__pycache__/
+
+# Distribution / packaging
+.Python
+env/
+bin/
+build/
+develop-eggs/
+dist/
+eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Editors
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+.Trashes
+Thumbs.db
+
+# Testing
+.coverage
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+
+#env files, env dev file should be used for development only
+.env
+.env.prod

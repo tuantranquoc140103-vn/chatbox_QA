@@ -1,0 +1,32 @@
+# Bỏ qua các thư mục môi trường ảo
+.venv/
+venv/
+
+# Bỏ qua các tệp và thư mục liên quan đến Git
+.git/
+.gitignore
+
+# Bỏ qua các tệp cấu hình nhạy cảm
+.env
+
+# Bỏ qua các tệp bytecode Python
+__pycache__/
+*.pyc
+
+# Bỏ qua các tệp nhật ký
+*.log
+
+# Bỏ qua các tệp cơ sở dữ liệu
+*.sqlite3
+*.db
+
+# Bỏ qua các tệp tạm thời hoặc hệ thống
+.DS_Store
+
+# Bỏ qua các thư mục xây dựng và phân phối
+build/
+dist/
+*.egg-info/
+
+# Bỏ qua các tệp cache của Streamlit
+.streamlit/cache/

@@ -1,0 +1,25 @@
+
+services:
+  app:
+    # image: demo_chatbox_qa-app:latest
+    build:
+      context: . # Xây dựng từ Dockerfile trong thư mục hiện tại
+    ports:
+      - "8503:8501" # Ánh xạ cổng 8501 của máy chủ tới cổng 8501 của container
+    env_file:
+      - .env.dev # Tải các biến môi trường từ tệp .env
+    # volumes:
+    #   - ./qdrant_service:/app/services/qdrant_service.py
+    networks:
+      - deomo_chatbox_network
+      # - anythingllm-instance2_anything-llm
+    restart: unless-stopped
+
+networks:
+  deomo_chatbox_network:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 192.168.4.0/24
+  # anythingllm-instance2_anything-llm:
+  #   external: true
